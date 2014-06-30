@@ -10,3 +10,5 @@ The file **ExcelFunctions.R** included in the BERT install directory includes a 
 
 BERT installs a function `Excel`, in the `BERT` environment, which wraps the Excel API callback function.  It also installs a wrapper class `xlRefClass` for Excel References.  When R code calls the Excel callback function, any Excel references are returned as the **xlRefClass** type.  Similarly if you pass this class to the Excel function, BERT will construct Excel References.
 
+To call the Excel API directly, use the function `Excel` in the `BERT` environment.  The first parameter is the Excel API function number.  The second parameter is a list containing any arguments.  For each argument, type conversion between Excel and R is handled as elsewhere in BERT, except that Excel references are translated into the `xlRefClass` type and vice-versa.
+
