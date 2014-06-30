@@ -27,7 +27,7 @@ With the BERT add-in, adding factorization is easy:
 
     ![Function results](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/fact2.png)
 
-    and now we can factorize within Excel!
+and now you can factorize within Excel!  Using BERT, adding R functions to Excel is trivial.  
 
 
 
