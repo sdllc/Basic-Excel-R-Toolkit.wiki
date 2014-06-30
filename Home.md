@@ -17,9 +17,18 @@ With the BERT add-in, adding factorization is easy:
 
  * Tell BERT to reload the source file
 
-    
+    ![Reloading source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/reload.png)
 
  * Use the function in Excel
+
+    ![Using the function in Excel](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/fact1.png)
+
+    there's a handy tooltip
+
+    ![Function results](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/fact2.png)
+
+    and now we can factorize within Excel!
+
 
 
 
