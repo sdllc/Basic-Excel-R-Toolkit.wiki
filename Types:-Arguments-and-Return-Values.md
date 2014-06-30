@@ -2,6 +2,10 @@
 
 Calling R functions from Excel, and returning values to Excel, requires some conversion between different type systems.  Generally this is transparent to the user, but there are some special cases which need attention.
 
+#### Complex Numbers ####
+
+We don't support complex numbers.  Excel sort of supports them, but not really -- they are actually Strings.  The Excel function `COMPLEX` will insert a string like "2+i" into a cell.  Thus it's impossible to tell the difference between a string and a complex number.  We could guess (and it might not be that expensive), but for now we are not doing that.  
+
 #### Arguments (Excel > R) ####
 
 When calling R functions from Excel, values are passed as the type Excel thinks they are.  Usually this means numeric values are Reals, although in some cases these may be Integers.  Excel supports Integer, Real (double), Logical (boolean), and String.
