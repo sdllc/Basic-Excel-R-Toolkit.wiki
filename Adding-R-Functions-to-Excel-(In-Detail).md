@@ -32,7 +32,7 @@ Back in Excel, click the **ADD-INS** tab.  From the **BERT** menu, select **Relo
 
 If there are any errors, you will see a message in the Excel status bar.  If not, you're good to go.
 
-All functions in the startup file are loaded into Excel's namespace (they're prefaced with `R.`).  Internally, the add-in loads the file into the R workspace then uses `lsf.str` to find functions.  The Add-in then creates a wrapper function and registers that function with Excel.
+All functions in the startup file are loaded into Excel's namespace (they're prefaced with `R.`).  Internally, the add-in loads the file into the R workspace then uses `lsf.str` to find functions.  For each function it finds, the Add-in creates a wrapper function and registers that wrapper function with Excel.
 
 3. Using Functions
 ------------------
