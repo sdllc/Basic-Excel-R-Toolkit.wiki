@@ -4,9 +4,16 @@
 
 That's pretty much it - you are calling R from Excel.  Read on to add your own functions.
 
- 3. Click the Excel **ADD-INS** tab, click the **BERT** menu and select **Home Directory**.  This will pop up a directory window showing the BERT install directory.
+ 1. Click the Excel **ADD-INS** tab, click the **BERT** menu and select **Home Directory**.  This will pop up a directory window showing the BERT install directory.
 
- 4. Open the file "functions.R" in your favorite code editor.  Change one of the functions or write a new function.
+ 2. Open the file "functions.R" in your favorite code editor.  Write a new function:
+
+        my.func <- function( a, b ){ a+b }
+and save the file.
+
+ 3. From the **BERT** menu, select **Reload Startup File**.  That will update Excel with your new function.
+
+ 4. Select a spreadsheet cell and type `=R.my.func( 3, 4 )`.
 
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/releases/latest
