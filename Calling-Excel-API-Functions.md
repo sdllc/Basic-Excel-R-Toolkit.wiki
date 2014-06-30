@@ -4,7 +4,13 @@ The file **ExcelFunctions.R** included in the BERT install directory includes a 
 
 #### Excel Functions ####
 
-See the file **ExcelFunctions.R** for full details.  Here are the basics:
+To include the Excel helper functions, source the **ExcelFunctions.R** file in the BERT console or in your startup file:
+
+```R
+source( file.path( BERT$HOME, "ExcelFunctions.R" ));
+```
+
+See the source file for the details.  Here are the basic functions:
 
  * Set.Cell( reference, formula )
 
