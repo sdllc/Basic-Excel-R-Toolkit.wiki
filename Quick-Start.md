@@ -1,7 +1,7 @@
 Running R code from Excel in 2 steps:
 -------------------------------------
 
- 1. Install the [latest release] [1] using the installer.  You don't need to be Administrator and there's no configuration required.
+ 1. Download and install the [latest release] [1].  You don't need to be Administrator and there's no configuration required.
 
  2. Open an Excel spreadsheet, select a cell and type `=R.fibonacci(10)`.  
 
