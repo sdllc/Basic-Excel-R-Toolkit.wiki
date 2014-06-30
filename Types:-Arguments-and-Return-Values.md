@@ -55,7 +55,13 @@ To resize an Array formula:
 
 Using Arrays as function arguments:
 
-Some (but not all) Excel functions can take Arrays as arguments.  For example, `=SUM( R.Identity( 4 ))`.
+Some (but not all) Excel functions can take Arrays as arguments.  For example, 
+
+```
+=SUM( R.Identity( 4 ))
+```
+
+Where `R.Identity` is a function from our sample functions.R file that returns the identity matrix (via R's `diag` function).
 
 Many people don't know that Excel includes a number of matrix functions including math operations, transposition, and inversion.  These all take (and return) Excel Arrays.
 
