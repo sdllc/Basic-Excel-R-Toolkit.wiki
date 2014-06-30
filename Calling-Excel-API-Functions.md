@@ -1,6 +1,6 @@
 BERT is an XLL Excel Add-in, which means it can use the Excel C API.  This is a powerful, and potentially dangerous, way to interact with Excel.  It is generally faster than using COM (like VBA) because it does not have any abstraction.
 
-The file **ExcelFunctions.R** included in the BERT install directory includes a number of helper functions which call various Excel functions.  These should be easier to use than using the Excel API directly.
+The file **ExcelFunctions.R** included in the BERT install directory includes a number of helper functions which call various Excel functions.  These should be easier to use than using the Excel API directly.  Excel has a lot of historical weirdness which makes it tricky to do things by hand - for example, you cannot set a cell formula using *A1* notation, you have to use *R1C1* notation.  The wrapper functions will take care of all this for you.
 
 #### Excel Functions ####
 
