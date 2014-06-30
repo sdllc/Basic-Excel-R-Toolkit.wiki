@@ -34,11 +34,13 @@ If there are any errors, you will see a message in the Excel status bar.  If not
 
 All functions in the startup file are loaded into Excel's namespace (they're prefaced with `R.`).  Internally, the add-in loads the file into the R workspace then uses `lsf.str` to find functions.  The Add-in then creates a wrapper function and registers that function with Excel.
 
-If you open the **Insert Function** dialog in Excel (`Shift+F3`, or the *f(x)* button) these functions will appear in the category *Exported R Functions*:
+If you open the **Insert Function** dialog in Excel (`Shift+F3`, or the `f(x)` button), R functions from the startup file will appear in the category *Exported R Functions*:
 
 ![Exported R Functions](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/insertfunction.png)
 
+Inserting a specific function will show the named arguments and default values (if any):
 
+![Exported R Functions](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/arguments.png)
 
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
