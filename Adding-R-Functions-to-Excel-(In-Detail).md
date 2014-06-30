@@ -49,6 +49,7 @@ Inserting a specific function will show the named arguments and default values (
 
 ![Exported R Functions](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/arguments.png)
 
+When you type one of these functions into a cell, or when the spreadsheet recalculates, Excel calls the wrapper method installed by the BERT Add-in.  The Add-in collects any arguments passed with the function and converts these into R types.  It then uses `do.call` to run the function.  Any return value is converted to an Excel type and returned.
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
 
