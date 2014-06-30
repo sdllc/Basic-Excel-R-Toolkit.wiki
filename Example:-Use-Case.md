@@ -10,7 +10,7 @@ With the BERT add-in, adding factorization is easy:
     CHOLESKY <- function( mat ){ chol(mat) }
     ```
 
- 3. Tell BERT to reload it (it loads automatically on startup, but you need to reload any changes)
+ 3. Tell BERT to update (it loads automatically on startup, but you need to reload changes)
 
     ![Reloading source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/reload.png)
 
