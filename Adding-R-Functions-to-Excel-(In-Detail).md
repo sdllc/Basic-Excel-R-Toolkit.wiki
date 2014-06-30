@@ -1,6 +1,6 @@
 The first step is to write an R function.  You can write functions directly in the R startup file, although for more complex functions it makes sense to use separate files and `source` them into the environment.  You might also maintain code on a remote file or http server, for central management.
 
-For the most part you don't have to worry about argument and return types, they will behave as expected.  There are a few caveats regarding matrices and ranges, though -- see [the page on types] [1].
+For the most part you don't have to worry about argument and return types, they will behave as expected.  There are a few caveats regarding matrices and ranges, though, and we don't support complex numbers -- see [the page on types] [1].
 
 For this walkthrough, we will use a simple factorization example and write it in the startup file.
 
