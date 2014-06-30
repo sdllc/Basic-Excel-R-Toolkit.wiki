@@ -6,7 +6,7 @@ The Basic Excel R Toolkit (BERT) is an Excel add-in designed to run R functions 
  * [Example: Use Case] [2]
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Quick-Start
-[2]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Quick-Start
+[2]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Example:-Use-Case
 
 
 
