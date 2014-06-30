@@ -7,4 +7,4 @@ However this is fixed overhead, and beyond this the calculation time is entirely
 More importantly for performance, BERT is not threaded.  Excel 2007 and later can use multiple cores to calculate a spreadsheet (provided there are independent parts of a spreadsheet).  BERT functions are (for now, at least) single threaded and will therefore only be calculated on one thread.
 
 
-* The simplest possible function that takes arguments, so we can force Excel to recalculate it.  
+\* The simplest possible function that takes arguments, so we can force Excel to recalculate it.  
