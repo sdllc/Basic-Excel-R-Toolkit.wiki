@@ -4,7 +4,21 @@ The file **ExcelFunctions.R** included in the BERT install directory includes a 
 
 #### Excel Functions ####
 
+ * Set.Cell( reference, formula )
 
+Sets a cell's formula.  Only a single cell can be set at a time.
+
+````R
+Set.Cell( "A2", "=EXP(A1)" )
+``` 
+
+ * Get.Range( reference ) 
+
+Get a cell or range of cells, as a matrix.
+
+```R
+mat <- Get.Range( "A2:C4" )
+```
 
 #### Internal Details ####
 
