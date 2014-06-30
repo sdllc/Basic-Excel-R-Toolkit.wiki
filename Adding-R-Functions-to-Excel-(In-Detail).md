@@ -6,9 +6,12 @@ For this walkthrough, we will use a simple factorization example and write it in
 
 In Excel, click the **ADD-INS** tab.  On the BERT menu, select **Home Directory**.  This will open a file browser in the BERT home directory (by default this is in your user directory).
 
+Open the file in your favorite editor.  Here, I'm using [Scite] [2].  
 
+![Editing source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/editing.png)
 
+Note the function takes two arguments, and the second has a default value.
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
 
-
+[2]: http://www.scintilla.org/SciTE.html
