@@ -4,6 +4,9 @@ For the most part you don't have to worry about argument and return types, they 
 
 For this walkthrough, we will use a simple factorization example and write it in the startup file.
 
+1. Writing the Function
+-----------------------
+
 In Excel, click the **ADD-INS** tab.  On the BERT menu, select **Home Directory**.  This will open a file browser in the BERT home directory (by default this is in your user directory).
 
 Open the file in your favorite editor.  Here, I'm using [Scite] [2]:  
