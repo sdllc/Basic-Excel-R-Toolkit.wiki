@@ -24,4 +24,5 @@ With the BERT add-in, adding factorization is easy:
 
 and now you can do your factorization!  Using BERT, adding R functions to Excel is trivial.  
 
+Just to check that it's correct, you can use the Excel function
 
