@@ -21,6 +21,26 @@ CHOLESKY <- function( mat, pivot=FALSE ){ chol(mat, pivot) }
 
 Then save the file and switch back to Excel.
 
+2. Installing the Function in Excel
+-----------------------------------
+
+Functions in your startup file (or sourced in your startup file) are loaded automatically when Excel starts.  If you make changes, though, you need to reload the code.
+
+Back in Excel, click the **ADD-INS** tab.  From the **BERT** menu, select **Reload Startup File**.
+
+![Reload source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/reload.png)
+
+If there are any errors, you will see a message in the Excel status bar.  If not, you're good to go.
+
+All functions in the startup file are loaded into Excel's namespace (they're prefaced with `R.`).  Internally, the add-in loads the file into the R workspace then uses `lsf.str` to find functions.  The Add-in then creates a wrapper function and registers that function with Excel.
+
+If you open the **Insert Function** dialog in Excel (`Shift+F3`, or the *f(x)* button) these functions will appear in the category *Exported R Functions*:
+
+![Exported R Functions](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/insertfunction.png)
+
+
+
+
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
 
 [2]: http://www.scintilla.org/SciTE.html
