@@ -17,6 +17,8 @@ With the BERT add-in, adding factorization is easy:
 
  * Tell BERT to reload the source file
 
+    
+
  * Use the function in Excel
 
 
