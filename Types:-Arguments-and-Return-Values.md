@@ -16,7 +16,7 @@ If you pass an Excel range as an argument (e.g. `=R.SUM(A1:B2)`) it will be pass
 
 If your Excel range has headers, BERT won't automatically recognize this.  If you want to pass in data with row or column headers, your function will need to convert them from the first row/column of the matrix.
 
- * Three dots (...) Arguments
+ * Three Dots (...) Arguments
 
 You can use ... arguments in your functions, although only 16 arguments (total) will be accepted.  Argument names are used in the Excel function helper box, so to prevent confusion we suggest only using ... as the last argument.
 
