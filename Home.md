@@ -8,8 +8,8 @@ The Basic Excel R Toolkit (BERT) is an Excel add-in designed to run R functions 
 Just to be clear, BERT uses its own completely isolated R environment.  It won't be affected by (or screw up) any other R installation on your machine.  And that R environment is set up automatically by the installer, so it's basically one step.
 
 BERT supports Excel 2007, 2010 and 2013 in both 32- and 64-bit flavors.  
-The current build uses [R-3.1.0] [3].  We also use the [Scintilla] [4] text component.  
-BERT is licensed under the GPL.  See the source tree for BERT and third-party licenses.
+
+The current build uses [R-3.1.0] [3].  We also use the [Scintilla] [4] text component.  BERT is licensed under the GPL; see the source distribution for license information on BERT, R, and Scintilla.
 
 [1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Quick-Start
 [2]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Example:-Use-Case
