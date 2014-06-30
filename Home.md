@@ -13,7 +13,9 @@ With the BERT add-in, adding factorization is easy:
  * Open the R source file 
 
  * Write a method in the source file
-    `CHOLESKY <- function( mat ){ chol(mat) }
+    ```R
+    CHOLESKY <- function( mat ){ chol(mat) }
+    ```
 
  * Tell BERT to reload the source file
 
