@@ -4,8 +4,8 @@ For the most part you don't have to worry about argument and return types, they 
 
 For this walkthrough, we will use a simple factorization example and write it in the startup file.
 
-1. Writing the Function
------------------------
+1. Writing a Function
+---------------------
 
 In Excel, click the **ADD-INS** tab.  On the BERT menu, select **Home Directory**.  This will open a file browser in the BERT home directory (by default this is in your user directory).
 
@@ -21,8 +21,8 @@ CHOLESKY <- function( mat, pivot=FALSE ){ chol(mat, pivot) }
 
 Then save the file and switch back to Excel.
 
-2. Installing the Function in Excel
------------------------------------
+2. Installing a Function in Excel
+---------------------------------
 
 Functions in your startup file (or sourced in your startup file) are loaded automatically when Excel starts.  If you make changes, though, you need to reload the code.
 
