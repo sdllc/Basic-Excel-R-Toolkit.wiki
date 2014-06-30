@@ -1,6 +1,6 @@
 You can use R to call VBA macros via the Excel API function `run`.  You can't use this method from a spreadsheet cell (this is an Excel restriction), but you can use it from the BERT console.  
 
-The *ExcelFunctions.R* file in the BERT install directory has a wrapper method for calling the Excel API method.  Source this file in the console, or in your startup file, with
+The **ExcelFunctions.R** file in the BERT install directory has a wrapper method for calling the Excel API method.  Source this file in the console, or in your startup file, with
 
 ```
 source( file.path( BERT$HOME, "ExcelFunctions.R" ));
