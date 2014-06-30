@@ -4,7 +4,7 @@ Calling R functions from Excel, and returning values to Excel, requires some con
 
 #### Complex Numbers ####
 
-We don't support complex numbers.  Excel sort of supports them, but not really -- they are actually Strings.  The Excel function `COMPLEX` will insert a string like "2+i" into a cell.  Thus it's impossible to tell the difference between a string and a complex number.  We could guess (and it might not be that expensive), but for now we are not doing that.  
+We don't support complex numbers.  Excel sort of supports them, but not really -- they are actually Strings. Thus it's impossible to tell the difference between a string and a complex number.  We could guess (and it might not be that expensive), but for now we are not doing that.  
 
 #### Arguments (Excel > R) ####
 
