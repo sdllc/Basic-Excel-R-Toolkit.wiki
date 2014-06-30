@@ -53,4 +53,10 @@ To resize an Array formula:
  3. You can now resize the range using the gripper (the square at the corner of the selection).
  4. Once you have resized the range, click in the function bar and press `Ctrl+Shift+Enter`.
 
+Using Arrays as function arguments:
+
+Some (but not all) Excel functions can take Arrays as arguments.  For example, `=SUM( R.Identity( 4 ))`.
+
+Many people don't know that Excel includes a number of matrix functions including math operations, transposition, and inversion.  These all take (and return) Excel Arrays.
+
 
