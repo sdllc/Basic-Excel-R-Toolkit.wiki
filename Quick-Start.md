@@ -15,8 +15,9 @@ Adding R Functions to Excel
  1. Click the Excel **ADD-INS** tab, click the **BERT** menu and select **Home Directory**.  This will pop up a directory window showing the BERT install directory.
 
  2. Open the file "functions.R" in your favorite code editor.  Write a new function:
-
-        my.func <- function( a, b ){ a+b }
+```R
+my.func <- function( a, b ){ a+b }
+```
 and save the file.
 
  3. From the **BERT** menu, select **Reload Startup File**.  That will update Excel with your new function.
