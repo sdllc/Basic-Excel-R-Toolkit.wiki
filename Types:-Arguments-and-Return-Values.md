@@ -2,7 +2,7 @@
 
 Calling R functions from Excel, and returning values to Excel, requires some conversion between different type systems.  Generally this is transparent to the user, but there are some special cases which need attention.
 
-### Arguments (Excel -> R) ###
+#### Arguments (Excel > R) ####
 
 When calling R functions from Excel, values are passed as the type Excel thinks they are.  Usually this means numeric values are Reals, although in some cases these may be Integers.  Excel supports Integer, Real (double), Logical (boolean), and String.
 
@@ -16,5 +16,41 @@ If you pass an Excel range as an argument (e.g. `=R.SUM(A1:B2)`) it will be pass
 
 If your Excel range has headers, BERT won't automatically recognize this.  If you want to pass in data with row or column headers, your function will need to convert them from the first row/column of the matrix.
 
+#### Return Values (R > Excel) ####
+
+As with arguments, most types can pass directly as return values.
+
+ * Single values
+
+Scalar values returned from functions are set as the appropriate type.
+
+ * Vectors, Lists, and Matrices
+
+Vectors, lists, and matrices are returned as the Excel Array type.  Conceptually this is similar to a generic matrix in R.  See the note on working with Excel Arrays below.  Row and column names are ignored for these types - to use row or column names, return a data frame.  
+
+ * Data Frames
+
+Data frames are handled specially to preserve row and column names.  If your function returns a data frame, this will be treated as an Excel Array with an additional row and column for the header names.
+
+#### Working with Excel Arrays ####
+
+Excel Arrays are an internal type that refer to multiple values.  Conceptually these are similar to generic matrices in R.  There are two general ways to use Arrays in R: inserting them into a range of cells, or passing them into functions.
+
+To insert an Array into a spreadsheet:
+
+ 1. Select a range of cells
+ 2. Type your function in the Excel function bar
+ 3. Press `Ctrl+Shift+Return`
+
+Once you've entered an Array formula, it will appear with braces in the Excel function bar.
+
+If your Array is larger than the selected range, data will be omitted.  If your Array is smaller than the selected range, you will see `#N/A` errors.  You can resize the range, but it's not easy.
+
+To resize an Array formula:
+
+ 1. Select the full range of cells.  You can also select one cell in the range and press `Ctrl+/`.
+ 2. Click in the function bar and press `Ctrl+Enter`.
+ 3. You can now resize the range using the gripper (the square at the corner of the selection).
+ 4. Once you have resized the range, click in the function bar and press `Ctrl+Shift+Enter`.
 
 
