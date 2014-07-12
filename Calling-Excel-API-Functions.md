@@ -2,6 +2,14 @@ BERT is an XLL Excel Add-in, which means it can use the Excel C API.  This is a 
 
 The file **ExcelFunctions.R** included in the BERT install directory includes a number of helper functions which call various Excel functions.  These should be easier to use than using the Excel API directly.  Excel has a lot of historical weirdness which makes it tricky to do things by hand - for example, you cannot set a cell formula using *A1* notation, you have to use *R1C1* notation.  The wrapper functions will take care of all this for you.
 
+#### Call Context ####
+
+Excel API functions are context-specific, meaning that some functions can only be called in a *macro* context; other functions can be called from spreadsheet cells.  Generally macro context functions are labeled in Excel documentation with "macro sheets only".
+
+If you call a macro-only API function from a spreadsheet cell, the call will fail.
+
+The BERT console operates in a macro context, so you can use macro-only functions in the console.  Functions that you call from the spreadsheet are naturally in a spreadsheet context and are more restricted.
+
 #### Excel Functions ####
 
 To include the Excel helper functions, source the **ExcelFunctions.R** file in the BERT console or in your startup file:
