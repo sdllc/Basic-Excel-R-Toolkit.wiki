@@ -12,7 +12,7 @@ With the BERT add-in, adding factorization is easy:
 
  3. Tell BERT to update (it loads automatically on startup, but you need to reload changes)
 
-    ![Reloading source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/reload.png)
+    ![Reloading source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/ribbon2.png)
 
  4. Use the function in Excel
 
