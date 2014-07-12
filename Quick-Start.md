@@ -12,7 +12,7 @@ That's pretty much it - you are calling R from Excel.  Read on to add your own f
 Adding R Functions to Excel
 --------------------------- 
 
- 1. Click the Excel **ADD-INS** tab, click the **BERT** menu and select **Home Directory**.  This will pop up a directory window showing the BERT install directory.
+ 1. Click the Excel **ADD-INS** tab, and click **Home Directory**.  This will pop up a directory window showing the BERT install directory.
 
  2. Open the file "functions.R" in your favorite code editor.  Write a new function:
 
