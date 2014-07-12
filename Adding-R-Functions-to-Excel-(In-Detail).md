@@ -53,7 +53,7 @@ When you type one of these functions into a cell, or when the spreadsheet recalc
 
 Any messages printed by functions are sent to the [BERT console] [3].  You can also use the console to test and debug your function.
 
-[1]: Types:-Arguments-and-Return-Values
+[1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
 
 [2]: http://www.scintilla.org/SciTE.html
 
