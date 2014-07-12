@@ -30,7 +30,7 @@ Back in Excel, click the **ADD-INS** tab.  From the **BERT** menu, select **Relo
 
 ![Reload source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/ribbon2.png)
 
-If there are any errors, you will see a message in the Excel status bar.  If not, you're good to go.
+If there are any errors, you will see a message in the Excel status bar.  If not, you're good to go.  To see error messages, open [the console] [3].
 
 All functions in the startup file are loaded into Excel's namespace (they're prefaced with `R.`).  Internally, the add-in loads the file into the R workspace then uses `lsf.str` to find functions.  For each function it finds, the Add-in creates a wrapper function and registers that wrapper function with Excel.
 
@@ -53,8 +53,8 @@ When you type one of these functions into a cell, or when the spreadsheet recalc
 
 Any messages printed by functions are sent to the [BERT console] [3].  You can also use the console to test and debug your function.
 
-[1]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/Types:-Arguments-and-Return-Values
+[1]: Types:-Arguments-and-Return-Values
 
 [2]: http://www.scintilla.org/SciTE.html
 
-[3]: https://github.com/StructuredDataLLC/Basic-Excel-R-Toolkit/wiki/The-Console
+[3]: The-Console
