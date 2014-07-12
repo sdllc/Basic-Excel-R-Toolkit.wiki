@@ -4,7 +4,6 @@ The console is available from the BERT menu on the Excel Add-ins tab.  It provid
 
 This is not the standard R console (although we made it look similar), but it is a standard R environment so anything you normally do - installing packages, drawing plots, calling `?help` - will work as expected.
 
-The console can be configured (fonts and colors), but for now this has to be done in the registry, there's no configuration UI.
 
 
  
