@@ -28,7 +28,7 @@ Functions in your startup file (or sourced in your startup file) are loaded auto
 
 Back in Excel, click the **ADD-INS** tab.  From the **BERT** menu, select **Reload Startup File**.
 
-![Reload source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/reload.png)
+![Reload source file](https://raw.githubusercontent.com/StructuredDataLLC/Basic-Excel-R-Toolkit/master/images/ribbon2.png)
 
 If there are any errors, you will see a message in the Excel status bar.  If not, you're good to go.
 
