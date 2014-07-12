@@ -8,7 +8,7 @@ Excel API functions are context-specific, meaning that some functions can only b
 
 If you call a macro-only API function from a spreadsheet cell, the call will fail.
 
-The BERT console operates in a macro context, so you can use macro-only functions in the console.  Functions that you call from the spreadsheet are naturally in a spreadsheet context and are more restricted.
+The [BERT console] [1] operates in a macro context, so you can use macro-only functions in the console.  Functions that you call from the spreadsheet are naturally in a spreadsheet context and are more restricted.  The Excel helper functions described below are for use in a macro context.
 
 #### Excel Functions ####
 
@@ -41,3 +41,5 @@ mat <- Get.Range( "A2:C4" )
 BERT installs a function `Excel`, in the `BERT` environment, which wraps the Excel API callback function.  It also installs a wrapper class `xlRefClass` for Excel References.  When R code calls the Excel callback function, any Excel references are returned as the **xlRefClass** type.  Similarly if you pass this class to the Excel function, BERT will construct Excel References.
 
 To call the Excel API directly, use the function `Excel` in the `BERT` environment.  The first parameter is the Excel API function number.  The second parameter is a list containing any arguments.  For each argument, type conversion between Excel and R is handled as elsewhere in BERT, except that Excel references are translated into the `xlRefClass` type and vice-versa.
+
+[1]: The-Console
