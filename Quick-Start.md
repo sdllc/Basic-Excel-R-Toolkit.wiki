@@ -22,7 +22,7 @@ Adding R Functions to Excel
     
     and save the file.
 
- 3. From the **BERT** menu, select **Reload Startup File**.  That will update Excel with your new function.
+ 3. On the **ADD-INS** tab, click **Reload Startup File**.  That will update Excel with your new function.
 
  4. Select a spreadsheet cell and type `=R.my.func( 3, 4 )`.
 
