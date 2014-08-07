@@ -21,3 +21,16 @@ Sub RunSomeCode()
 End Sub
 ```
 
+You can also call methods with arguments (and return values) using the `BERT.Call` method:
+
+```
+Sub RunAMethod()
+
+   Dim v As Variant
+   v = Application.Run("BERT.Call", "rbeta", 100, 2, 5)
+   ActiveSheet.Range("A1:A100").Value = v
+
+End Sub
+```
+
+
