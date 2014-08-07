@@ -35,6 +35,6 @@ End Sub
 
 See a more complicated example: [kmeans.xlsb][1]
 
-[1]: bert-toolkit.com/files/kmeans.xlsb
+[1]: http://bert-toolkit.com/files/kmeans.xlsb
 
 
