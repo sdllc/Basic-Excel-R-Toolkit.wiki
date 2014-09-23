@@ -24,6 +24,10 @@ If your Excel range has headers, BERT won't automatically recognize this.  If yo
 
 You can use ... arguments in your functions, although only 16 arguments (total) will be accepted.  Argument names are used in the Excel function helper box, so to prevent confusion we suggest only using ... as the last argument.
 
+ * Function (Tilde) Arguments
+
+We don't support function arguments (e.g. Y ~ X ).  There's no meaningful way to represent a function argument in Excel.  If you want to use function arguments, we suggest using separate arguments and then constructing the function in your R code.
+
 #### Return Values (R > Excel) ####
 
 As with arguments, most types can pass directly as return values.
