@@ -71,6 +71,6 @@ Some (but not all) Excel functions can take Arrays as arguments.  For example,
 
 Where `R.Identity` is a function from our sample functions.R file that returns the identity matrix (via R's `diag` function).
 
-Many people don't know that Excel includes a number of matrix functions including math operations, transposition, and inversion.  These all take (and return) Excel Arrays.
+Many people don't know that Excel includes a number of matrix functions including math operations, transposition, and inversion.  These all take (and return) Excel Arrays.  In the **Insert Function** Dialog, matrix operations are in the **Math and Trig** section.  Functions include MINVERSE, MUNIT, MMULT, MDETERM, and TRANSPOSE.
 
 
