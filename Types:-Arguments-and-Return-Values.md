@@ -42,7 +42,7 @@ Data frames are handled specially to preserve row and column names.  If your fun
 
 #### Working with Excel Arrays ####
 
-Excel Arrays are an internal type that refer to multiple values.  Conceptually these are similar to generic matrices in R.  There are two general ways to use Arrays in R: inserting them into a range of cells, or passing them into functions.
+Excel Arrays are an internal type that refer to multiple values.  Conceptually these are similar to generic matrices in R.  There are two general ways to use Arrays in Excel: inserting them into a range of cells, or passing them into functions.
 
 To insert an Array into a spreadsheet:
 
