@@ -3,9 +3,9 @@ Running R code from Excel in 2 steps:
 
  1. Download and install the [latest release] [1].  You don't need to be Administrator and there's no configuration required.
 
- 2. Open an Excel spreadsheet, select a cell and type `=R.fibonacci(10)`.  
+ 2. Open an Excel spreadsheet, select a cell and type `=R.sum(1,2)`.  
 
-That's pretty much it - you are calling R from Excel.  Read on to add your own functions.
+That's pretty much it - you are calling R from Excel.  Of course that's not a particularly useful function; read on to add your own functions.
 
 ---
 
